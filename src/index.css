@@ -1,0 +1,13 @@
+:root {
+  --font: 'Cinzel', serif;
+  --text-color: #ffffff;
+  --box-shadow-color: 1px 3px 3px 3px rgba(0, 0, 0, 0.1);
+  --box-shadow-color-wh: 1px 3px 3px 3px rgba(255, 255, 255, 0.1);
+  --h1-size: 2.4rem;
+}
+
+body {
+  font-family:'Cinzel', serif;
+}
+
+ 
